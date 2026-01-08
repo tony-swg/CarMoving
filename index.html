@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>联系车主挪车</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f5f7;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            color: #333;
+        }
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 80%;
+            max-width: 350px;
+        }
+        .car-icon {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+        h2 { margin: 10px 0; color: #1d1d1f; }
+        p { color: #86868b; line-height: 1.5; font-size: 14px; }
+        
+        .btn-call {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 40px;
+            background-color: #007aff; /* iOS 蓝色 */
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 18px;
+            transition: transform 0.2s ease;
+            box-shadow: 0 5px 15px rgba(0,122,255,0.3);
+        }
+        .btn-call:active {
+            transform: scale(0.95);
+            background-color: #0056b3;
+        }
+        .tip {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #b0b0b5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="car-icon">🚗</div>
+        <h2>您好！</h2>
+        <p>如遇阻碍或其他紧急情况<br>请点击下方按钮联系车主</p>
+        
+        <a href="tel:19891810613" class="btn-call">立即拨打电话</a>
+        
+        <div class="tip">温馨提示：为了您的隐私，通话将通过系统拨号盘发起</div>
+    </div>
+
+</body>
+</html>
